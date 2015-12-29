@@ -6,7 +6,9 @@ mmspa is a C library for calculating multimodal shortest paths.
 
 ### Multimodal routing plan
 
-## Data organization
+## [[Data organization]]
+
+multimodal graph set
 
 ### External data source
 
